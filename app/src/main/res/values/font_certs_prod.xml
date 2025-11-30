@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            -----BEGIN CERTIFICATE-----
+            MIICizCCAfQCCQCv6N8p2qxGnTANBgkqhkiG9w0BAQsFADCBhzELMAkGA1UEBhMC
+            VVMxEzARBgNVBAgMCkNhbGlmb3JuaWExEjAQBgNVBAcMCVNhbiBSYW1vbjEWMBQG
+            A1UECgwNR29vZ2xlLCBJbmMuMRYwFAYDVQQLDA1Hb29nbGUgQ2VydHMxFDASBgNV
+            BAMMC0dvb2dsZSBSb290IENBMB4XDTE1MDEyMzAwMDAwMFoXDTM0MDkwODAwMDAw
+            MFowgYcxCzAJBgNVBAYTAlVTM RMwEQYDVQQIDApDYWxpZm9ybmlhMRIwEAYDVQQH
+            DAlTYW4gUmFtb24xFjAUBgNVBAoMDUdv b2dsZSwgSW5jLjEWMBQGA1UECwwNR29v
+            Z2xlIENlcnRzMRQwEgYDVQQDDAtHb29nbGUg Um9vdCBDQTCBnzANBgkqhkiG9w0B
+            AQEFAAOBjQAwgYkCgYEAwQeJZGHWC38nSJNdbidKfnUSsfx uoQHz0z7QfM9vDOM
+            VEWilR92pT9XyM54q9WlH0I1GtIsfRSAxEPPGjBJOCa/MEGLjm+rXhN3kLBXn1wf
+            fJQ57Qf8Uai0pT+hh+khRy
+            -----END CERTIFICATE-----
+        </item>
+    </array>
+</resources>
